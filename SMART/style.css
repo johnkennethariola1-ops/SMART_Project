@@ -1,0 +1,234 @@
+/* GENERAL BODY STYLING */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212; /* Dark background */
+  color: #e0e0e0; /* Light text */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  background-color: #1f1f1f; /* Darker box */
+  color: #ffffff;
+  padding: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.5);
+  margin-bottom: 20px;
+}
+
+.header .logo {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.header .tagline {
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #1b1b1b;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.navbar a {
+  color: #e0e0e0;
+  margin: 0 15px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #1abc9c; /* Accent color */
+}
+
+/* SECTION HEADINGS */
+h1, h2, h3 {
+  text-align: center;
+  color: #ffffff;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS & LINKS */
+button, #sections a {
+  background-color: #1abc9c; /* Accent */
+  color: #121212;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+button:hover, #sections a:hover {
+  background-color: #16a085;
+  transform: scale(1.05);
+}
+
+/* PROBLEMS / QUIZ / NOTES BOX */
+#quizBox, #sharedNotes, .problem, #problemsContainer {
+  background-color: #1f1f1f; /* Dark box */
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+/* PROBLEM SECTION */
+.problem {
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #2a2a2a;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+.problem button {
+  margin-top: 10px;
+}
+
+/* ANSWERS */
+.answer {
+  background-color: #333333;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 8px;
+  font-family: 'Courier New', monospace;
+  display: inline-block;
+}
+
+/* FORM / FILE UPLOAD */
+form {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input[type="file"] {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: #1f1f1f;
+  color: #e0e0e0;
+  border: none;
+}
+
+/* QUIZ RESULTS / NOTES */
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #1f1f1f;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+  text-align: center;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+/* LINKS LIST ON HOMEPAGE */
+#sections {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#sections a {
+  display: inline-block;
+  margin: 10px 10px;
+}
+
+/* PRE / NOTES TEXT */
+pre {
+  background-color: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  color: #e0e0e0;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+  .navbar a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  .header .logo {
+    font-size: 28px;
+  }
+
+  .header .tagline {
+    font-size: 14px;
+  }
+
+  button, #sections a {
+    width: 90%;
+    margin: 10px auto;
+  }
+}
+/* Center paragraphs in About & Encouragement sections */
+#introduction p,
+#encouragement p {
+  text-align: center;       /* Center text */
+  font-size: 16px;          /* Slightly larger for readability */
+  color: #e0e0e0;           /* Light gray for dark background */
+  line-height: 1.6;         /* Better spacing */
+  margin: 10px auto 20px auto;  /* Top & bottom spacing */
+  max-width: 800px;         /* Limit width for readability */
+}
+#introduction p,
+#encouragement p {
+  background-color: #1f1f1f; /* Slightly lighter dark box */
+  padding: 15px;
+  border-radius: 8px;
+}
+/* Wrap all homepage buttons in a centered row */
+.card-links {
+  display: flex;              /* Flexbox to arrange buttons */
+  justify-content: center;    /* Center horizontally */
+  gap: 20px;                  /* Space between buttons */
+  flex-wrap: wrap;            /* Wrap on small screens */
+  margin-top: 20px;
+}
+
+/* Style each button/link */
+.card-links a {
+  display: inline-block;
+  background-color: #1abc9c;   /* Accent color */
+  color: #121212;              /* Dark text on accent */
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card-links a:hover {
+  background-color: #16a085;   /* Slightly darker accent on hover */
+  transform: scale(1.05);      /* Subtle zoom effect */
+}
+.card-links a {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
